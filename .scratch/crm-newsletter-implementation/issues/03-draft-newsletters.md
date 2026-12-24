@@ -7,11 +7,13 @@
 **Status:** ready-for-human
 
 - [x] Clarify missing or ambiguous send date, audience or approved parent theme before drafting or asset search. Support approved subsegments and optional free-form creative context.
-- [ ] Verify applicable references load for the test brief. Surface any packaging limitation rather than relying on the full v18 guide.
+- [x] Verify applicable references load for the test brief. Surface any packaging limitation rather than relying on the full v18 guide.
 - [x] Show the shared brief once. Return neutral A, B and C identifiers with distinct messages, subjects and bodies. Order fields as subject, preheader, in-email headline, body, CTA, destination and applicable terms. Keep hero evidence and review outside the copy. Put optional rationale after all required output.
 - [x] Demonstrate a no-offer brief with unavailable history and images. Warn clearly, omit heroes without sketches, concepts or placeholders and continue drafting. Keep output in chat only.
 
 ## Comments
+
+2026-12-24 — The user confirmed that the ChatLLM test seam for the synthetic brief was validated.
 
 2026-12-24 — Local chat exercise using [the package entry point](../../../skills/draft_brief/SKILL.md): `01/02`, warm leads or members, winter escape prompted clarification of date, audience and theme before drafting. The no-offer case below produced three distinct messages (remixing jeans, layering, planning ahead), each with two CTA placements and matching links. Shared warnings covered missing history and images; no heroes, substitutes or terms appeared. Drafts stayed in chat.
 
