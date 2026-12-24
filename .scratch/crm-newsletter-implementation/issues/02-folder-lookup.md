@@ -6,7 +6,15 @@
 
 **Status:** ready-for-agent
 
-- [ ] Freeze the planning month at brief start in America/Los_Angeles. Return that month and the preceding two, regardless of send date or later refinements. Test a January start and a Los Angeles month boundary.
-- [ ] Match names within the correct year and MARKETING ASSETS hierarchy, including Flats / Flat Lays, Model / New Looks and numbered or abbreviated months. No folder ID allowlist.
-- [ ] Report missing and ambiguous paths, continue with valid paths and never expand the window. Return no usable paths on lookup failure.
-- [ ] Demonstrate invocation in ChatLLM web or record the observed limitation and indicate that hero retrieval stays disabled. Distinguish advisory lookup from enforced Drive permissions.
+- [x] Freeze the planning month at brief start in America/Los_Angeles. Return that month and the preceding two, regardless of send date or later refinements. Test a January start and a Los Angeles month boundary.
+- [x] Match names within the correct year and MARKETING ASSETS hierarchy, including Flats / Flat Lays, Model / New Looks and numbered or abbreviated months. No folder ID allowlist.
+- [x] Report missing and ambiguous paths, continue with valid paths and never expand the window. Return no usable paths on lookup failure.
+- [x] Demonstrate invocation in ChatLLM web or record the observed limitation and indicate that hero retrieval stays disabled. Distinguish advisory lookup from enforced Drive permissions.
+
+## Comments
+
+2026-12-24 — **Hero retrieval stays disabled.** The organization ChatLLM URL returned HTTP 200 (HTML), but the workspace blocked the browser invocation check. No signed-in web skill run or per-user Drive listing was verified. This is a test limitation, not evidence that web scripts are unsupported. Until a web run demonstrates the lookup and connector without a local checkout, warn once, omit heroes and image checks, and continue copy, review, run record and refinement.
+
+Local contract: call `startBrief()` from [folder-lookup.mjs](../../../skills/crm-newsletter/scripts/folder-lookup.mjs) once at brief start. Retain the returned lookup for refinements, or reconstruct it with the original epoch milliseconds. After brief confirmation, call `await lookup(listFolders)`. The adapter must return all immediate child folder names, preserving duplicates, relative to the approved dailylookstudio@gmail.com library (`''` is its root). Reject incomplete or failed listings. Use only the operator's own connector. Show `months`, `paths` and each `warnings` entry; skip image search on empty paths. This is advisory scope, not a restriction on Drive permissions.
+
+Run `node --test` against the synthetic listings. Before enabling retrieval, reproduce the January and partial/failure cases in ChatLLM web and verify the actual connector paths under the operator's identity.
