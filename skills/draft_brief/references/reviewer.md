@@ -17,7 +17,7 @@ Prefer an isolated reviewer. Supply only the confirmed brief, applicable guidanc
 2. **Drafter:** Only if mandatory violations were found, address them together in one automatic round. Preserve unaffected copy and record what actually changed.
 3. **Reviewer:** Recheck revised options against the full checklist, including distinctness across the set. Issue one final verdict per option, counting shared warnings wherever they apply. Stop even if a new violation appears. Further edits are operator-directed.
 
-- **Blocked** — a mandatory violation remains, including an unsupported claim or incomplete offer. Identify the reason separately from usable copy.
+- **Blocked** — a mandatory violation remains, including an unsupported claim or incomplete offer.
 - **Approved with warnings** — usable copy with non-blocking limitations. Name the missing checks, such as unavailable history or hero evidence. Missing proof for a mandatory claim is not a warning-only case.
 - **Approved** — all applicable mandatory checks pass without outstanding warnings.
 
