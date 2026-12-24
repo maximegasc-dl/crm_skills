@@ -5,7 +5,7 @@ Review each option against the confirmed brief, applicable references, draft and
 ## Checks
 
 - [Audience](audiences.md) and [parent theme](themes.md): check lifecycle, inherited constraints, customer need and objective. Across proposals, check for distinct messages and approaches, not just new wording or imagery.
-- [Brand voice](brand-voice.md): check tone, assumptions, primary benefit, supporting idea, service facts and evidence for each claim. Compare available historical examples for relevance and repetition.
+- [Brand voice](brand-voice.md): check tone, assumptions, primary benefit, supporting idea, service facts and evidence for each claim. Use the drafter's unchanged campaign evidence set for relevance and repetition checks. Honor its coverage gaps; refer to the shared warning rather than repeating it per option.
 - [Copy specifications](copy-spec.md): check fields, inbox promise against body, scannability, format, counts, rendering evidence and personalization.
 - [CTA library](cta-library.md): check placements and follow each action through to its audience-specific destination.
 - [Offers](offers.md): check even inbox-only or implied incentives. Compare eligibility, timing, value, action, full URL and body terms against the same record across options. Check for unsolicited incentives when none applies.
