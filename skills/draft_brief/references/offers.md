@@ -10,9 +10,9 @@ For a campaign link, require the complete approved URL with the matching query p
 
 ## Check each draft against the confirmed offer
 
-- Communicate the same benefit and redemption conditions in every direction. Check all claims from subject through CTA for unsupported discounts, codes or deadlines.
+- Match the benefit and redemption conditions to the record. Check the subject, preheader, headline, body and CTAs for unsupported discounts, codes or deadlines.
 - Include a redemption CTA. Wording is illustrative; match every redemption placement to the approved action and exact URL, including query parameters. Check informational links against the [CTA library](cta-library.md).
-- Include the full legal block once in this option's Required terms field, even for an inbox-only or CTA-only mention. Compare verbatim with the confirmed record, including spelling, punctuation and any leading asterisk. Preserve literal characters when formatting in chat.
+- Include the full legal block once in this option's Required terms field, regardless of where the benefit is mentioned. Compare verbatim with the confirmed record, including spelling, punctuation and any leading asterisk. Preserve literal characters when formatting in chat.
 
 ## Prospects — regular welcome
 

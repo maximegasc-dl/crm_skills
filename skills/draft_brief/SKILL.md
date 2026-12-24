@@ -17,7 +17,7 @@ Before drafting or searching for assets, read [audiences](references/audiences.m
 - One real, unambiguous send date including year. Normalize to YYYY-MM-DD and use it for seasonal fit.
 - One audience and any subsegment validated against the audience guidance.
 - One approved parent theme with an objective in that audience's column. Keep optional free-form creative context as direction within that objective.
-- For Cancelled Customers, an offer-led theme or any supplied incentive (including in creative context), resolve [offer eligibility and redemption](references/offers.md). Otherwise proceed without an offer.
+- For Cancelled Customers, an offer-led theme, an offer request or any supplied incentive (including in creative context), resolve [offer eligibility and redemption](references/offers.md). Otherwise proceed without an offer.
 
 Ask together for only missing or ambiguous details. Suggest plausible catalogue matches for unknown labels or unsupported pairings, then wait. A complete brief needs no confirmation round. Format and creative context are optional.
 
