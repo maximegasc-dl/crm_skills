@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** ready-for-human — signed-in ChatLLM test import pending
+**Status:** ready-for-human
 
 - [x] Clarify missing or ambiguous send date, audience or approved parent theme before drafting or asset search. Support approved subsegments and optional free-form creative context.
 - [ ] Verify applicable references load for the test brief. Surface any packaging limitation rather than relying on the full v18 guide.

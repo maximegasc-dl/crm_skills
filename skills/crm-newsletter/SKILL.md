@@ -15,7 +15,7 @@ Read the linked files relative to this package at the steps below. If a required
 Before drafting or searching for assets, read [audiences](references/audiences.md) and [themes](references/themes.md). Resolve:
 
 - One real, unambiguous send date including year. Normalize to YYYY-MM-DD and use it for seasonal fit.
-- One audience. For a subsegment, establish CRM approval, parent audience and applicable conditions. Apply both parent and specific guidance.
+- One audience and any subsegment validated against the audience guidance.
 - One approved parent theme with an objective in that audience's column. Keep optional free-form creative context as direction within that objective.
 
 Ask together for only missing or ambiguous details. Suggest plausible catalogue matches for unknown labels or unsupported pairings, then wait. A complete brief needs no confirmation round. Format and creative context are optional.
@@ -28,7 +28,7 @@ Read [brand voice](references/brand-voice.md), [copy specifications](references/
 
 Use supplied campaign evidence as directed in brand voice. If unavailable, warn once that history comparisons and recent repetition checks were not possible. Hero retrieval is disabled in this build: do not search for images. Warn once that images are unavailable and visual checks were skipped. Omit hero evidence and all visual substitutes, including sketches, concepts and placeholders. Continue with complete copy.
 
-Develop three different reasons for the reader to act on the same objective. Compare the messages before presenting: if two differ only in wording, replace one. Give each its own subject and body, grounded in confirmed facts. Keep any confirmed offer identical throughout.
+Develop three different reasons for the reader to act on the same objective. Compare the messages before presenting: if two differ only in wording, replace one. Give each its own subject and body, grounded in confirmed facts.
 
 ## Present in chat
 
@@ -46,4 +46,4 @@ Use only **A**, **B**, **C** as headings, without pitches or angle labels. Each 
 
 Place evidence and review results outside the corresponding copy only when available. Do not invent a verdict.
 
-End required output with one run record referencing the shared brief: guidance build, package-relative names of files actually opened, resolved folders, image match and inspection counts, and whether an inspection cap applied. Mark unobserved data unavailable rather than zero. Only after this record may you add a short optional rationale.
+End required output with one run record referencing the shared brief: test build from this document's title, package-relative names of files actually opened, resolved folders, image match and inspection counts, and whether an inspection cap applied. Mark unobserved data unavailable rather than zero. Only after this record may you add a short optional rationale.
