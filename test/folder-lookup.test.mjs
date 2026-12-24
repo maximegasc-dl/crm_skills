@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { startBrief } from '../skills/crm-newsletter/scripts/folder-lookup.mjs'
+import { startBrief } from '../skills/draft_brief/scripts/folder-lookup.mjs'
 
 test('Los Angeles midnight starts January; later refinements keep the original window', async t => {
   t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2027-01-01T07:59:59Z') })

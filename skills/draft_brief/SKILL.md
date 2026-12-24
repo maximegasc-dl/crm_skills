@@ -1,5 +1,5 @@
 ---
-name: crm-newsletter
+name: draft_brief
 description: Draft three competing DailyLook newsletters in chat for one operator-selected low-impact send.
 disable-model-invocation: true
 ---

@@ -13,9 +13,9 @@
 
 ## Comments
 
-2026-12-24 — Local chat exercise using [the package entry point](../../../skills/crm-newsletter/SKILL.md): `01/02`, warm leads or members, winter escape prompted clarification of date, audience and theme before drafting. The no-offer case below produced three distinct messages (remixing jeans, layering, planning ahead), each with two CTA placements and matching links. Shared warnings covered missing history and images; no heroes, substitutes or terms appeared. Drafts stayed in chat.
+2026-12-24 — Local chat exercise using [the package entry point](../../../skills/draft_brief/SKILL.md): `01/02`, warm leads or members, winter escape prompted clarification of date, audience and theme before drafting. The no-offer case below produced three distinct messages (remixing jeans, layering, planning ahead), each with two CTA placements and matching links. Shared warnings covered missing history and images; no heroes, substitutes or terms appeared. Drafts stayed in chat.
 
-The isolated browser reached Sign In, not the import screen. Web reference loading is unverified, not known to be unsupported. In a signed-in test import of `skills/crm-newsletter`, repeat with this synthetic brief:
+The isolated browser reached Sign In, not the import screen. Web reference loading is unverified, not known to be unsupported. In a signed-in test import of `skills/draft_brief`, repeat with this synthetic brief:
 
 > January 16, 2027; Existing Customers, CRM-approved weekend travelers subsegment (active members with a weekend trip planned, no extra conditions); Effortless / proactive outfit & occasion planning; plain text, packing light for a winter weekend, no offer. No history or images available.
 

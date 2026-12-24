@@ -1,6 +1,6 @@
 # CRM handoff: v18 → newsletter references
 
-**Pending CRM approval.** [Ticket 01](issues/01-migrate-guidance.md) covers extraction only. [V18](../../dailylook_crm_brand_voice_and_writing_principles_v18.md) remains unchanged for provenance. The [v1 specification](../crm-newsletter/spec.md) governs scope. The [eight references](../../skills/crm-newsletter/references/) are candidates for review, not a published workflow.
+**Pending CRM approval.** [Ticket 01](issues/01-migrate-guidance.md) covers extraction only. [V18](../../dailylook_crm_brand_voice_and_writing_principles_v18.md) remains unchanged for provenance. The [v1 specification](../crm-newsletter/spec.md) governs scope. The [eight references](../../skills/draft_brief/references/) are candidates for review, not a published workflow.
 
 ## Coverage by source section
 
