@@ -52,6 +52,14 @@ Only when enabled and the brief is confirmed:
 
 After hero selection or fallback, read [proposal review](references/reviewer.md) and run its checklist and correction process for A, B and C.
 
+## Refine a selected direction
+
+When the operator selects an option and requests changes, retain its identifier and revise only that option by default. Preserve all unrelated copy, approved terms, verified hero and campaign evidence unless the requested change or a newly applicable rule affects them. Do not regenerate the other options. On an explicit request to regenerate all three, develop and review all three as described above.
+
+If the audience, send date, parent theme or offer changes, first flag the affected brief fields and dependent copy, eligibility, destinations, terms and evidence as applicable. Revalidate the revised brief using **Confirm the brief**; ask for missing or ambiguous details and wait before rewriting. Recheck evidence and heroes for the revised brief, disclose gaps and omit any hero no longer verified as suitable. Keep the original brief-start lookup and planning window throughout refinement, even when the send date changes; never restart or expand it.
+
+Review the revised option again using the complete review checklist and correction process. Supply the unchanged options as comparison context for distinctness without returning or rewriting them. Retain the original evidence where still applicable and identify any gaps or newly obtained evidence. Apply the same verdict and blocked-copy rules. Present the selected option in full with the required fields in their existing order, followed by its hero if verified, verdict, warnings and corrections. Include the shared brief, shared warnings and one updated run record as specified below; place any optional explanation after the record.
+
 ## Present in chat
 
 State the shared brief once: date, audience and any subsegment, parent theme, optional context, objective and applicable offer. Identify the review mode. Group shared warnings and skipped checks here once, naming affected identifiers.
