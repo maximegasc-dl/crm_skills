@@ -1,8 +1,18 @@
 # Offers: eligibility, action, destination and exact terms
 
-Use one confirmed offer across directions. Before making a claim or using an offer CTA, establish eligibility for the whole segment from the brief. Ask if unclear, especially for a generic cancelled audience. Use a standard offer only when eligible. Existing Customers have no default offer. For an unlisted incentive, obtain approved eligibility, benefit, CTA, destination and terms rather than borrowing a record. Use urgency only for a confirmed deadline.
+## Resolve the brief
 
-Whenever an offer appears anywhere, even just in the subject, preheader or CTA, include its full literal text below in the email body. Copy the contents of the matching block, including any leading asterisk and original spelling. Do not combine records, shorten terms or add invented conditions. With no offer communicated, omit terms. CTA wording below is illustrative. Where only a parameter is known, obtain the complete approved campaign URL; never construct one from a standard destination.
+Honor an explicit no-offer brief. If that conflicts with an offer-led theme, ask which to change. For a generic cancelled audience with no offer decision, ask whether the entire segment qualifies for the regular welcome-back waiver or the operator wants no offer. Existing Customers have no default offer.
+
+Match the requested benefit to one record below. Confirm every condition for the entire segment, including any subsegment restrictions. If eligibility is uncertain or mixed, ask and wait. If the segment fails a condition, explain why and request a revised brief rather than substituting another incentive. For an unlisted incentive, obtain approved eligibility, benefit, CTA, destination and terms rather than borrowing a record.
+
+For a campaign link, require the complete approved URL with the matching query parameter and value. If missing, blank, incorrect or mixed with another offer's parameters, ask for a corrected URL before drafting. Never build one from a standard destination.
+
+## Check each draft against the confirmed offer
+
+- Communicate the same benefit and redemption conditions in every direction. Check all claims from subject through CTA for unsupported discounts, codes or deadlines.
+- Include a redemption CTA. Wording is illustrative; match every redemption placement to the approved action and exact URL, including query parameters. Check informational links against the [CTA library](cta-library.md).
+- Include the full legal block once in this option's Required terms field, even for an inbox-only or CTA-only mention. Compare verbatim with the confirmed record, including spelling, punctuation and any leading asterisk. Preserve literal characters when formatting in chat.
 
 ## Prospects — regular welcome
 

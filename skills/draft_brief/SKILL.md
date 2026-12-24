@@ -4,7 +4,7 @@ description: Draft three competing DailyLook newsletters in chat for one operato
 disable-model-invocation: true
 ---
 
-# DailyLook CRM newsletter · test build 03
+# DailyLook CRM newsletter · test build 04
 
 Keep drafts and the run record in this chat only. Leave scheduling, planner updates, artwork and sending to the operator.
 
@@ -17,10 +17,9 @@ Before drafting or searching for assets, read [audiences](references/audiences.m
 - One real, unambiguous send date including year. Normalize to YYYY-MM-DD and use it for seasonal fit.
 - One audience and any subsegment validated against the audience guidance.
 - One approved parent theme with an objective in that audience's column. Keep optional free-form creative context as direction within that objective.
+- For Cancelled Customers, an offer-led theme or any supplied incentive (including in creative context), resolve [offer eligibility and redemption](references/offers.md). Otherwise proceed without an offer.
 
 Ask together for only missing or ambiguous details. Suggest plausible catalogue matches for unknown labels or unsupported pairings, then wait. A complete brief needs no confirmation round. Format and creative context are optional.
-
-For an offer request or offer-led theme, read [offers](references/offers.md). Resolve eligibility and one matching offer before writing; ask if unclear. Otherwise proceed without an incentive or terms.
 
 ## Draft
 
@@ -29,6 +28,8 @@ Read [brand voice](references/brand-voice.md), [copy specifications](references/
 Use supplied campaign evidence as directed in brand voice. If unavailable, warn once that history comparisons and recent repetition checks were not possible. Hero retrieval is disabled in this build: do not search for images. Warn once that images are unavailable and visual checks were skipped. Omit hero evidence and all visual substitutes, including sketches, concepts and placeholders. Continue with complete copy.
 
 Develop three different reasons for the reader to act on the same objective. Compare the messages before presenting: if two differ only in wording, replace one. Give each its own subject and body, grounded in confirmed facts.
+
+Before presenting, check A, B and C independently. For a confirmed offer, apply the [per-draft checks](references/offers.md#check-each-draft-against-the-confirmed-offer) against the same record, not another draft. Otherwise verify each option is free of incentives, redemption CTAs, offer links and terms. Correct mismatches and recheck the affected option.
 
 ## Present in chat
 
