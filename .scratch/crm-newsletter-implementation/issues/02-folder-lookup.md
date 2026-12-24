@@ -17,4 +17,6 @@
 
 Local contract: call `startBrief()` from [folder-lookup.mjs](../../../skills/draft_brief/scripts/folder-lookup.mjs) once at brief start. Retain the returned lookup for refinements, or reconstruct it with the original epoch milliseconds. After brief confirmation, call `await lookup(listFolders)`. The adapter must return all immediate child folder names, preserving duplicates, relative to the approved dailylookstudio@gmail.com library (`''` is its root). Reject incomplete or failed listings. Use only the operator's own connector. Show `months`, `paths` and each `warnings` entry; skip image search on empty paths. This is advisory scope, not a restriction on Drive permissions.
 
-Run `node --test` against the synthetic listings. Before enabling retrieval, reproduce the January and partial/failure cases in ChatLLM web and verify the actual connector paths under the operator's identity.
+Run `node --test` against the synthetic listings. For acceptance, reproduce the January and partial/failure cases in ChatLLM web and verify the actual connector paths under the operator's identity.
+
+2026-12-24 - At the operator's request, build 08 enables hero retrieval for CRM acceptance testing. The earlier web and Drive verification limitations remain open; enabling the flow does not establish that lookup invocation, connector access, visual inspection or link verification works. Use the documented warning-and-skip fallback when unavailable.
