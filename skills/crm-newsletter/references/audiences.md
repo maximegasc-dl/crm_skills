@@ -1,10 +1,10 @@
 # Audience and lifecycle
 
-Match the brief to one parent below before choosing a [theme](themes.md). An explicitly CRM-approved subsegment inherits its parent's messaging and adds its specific eligibility conditions. V18 supplies no complete approved subsegment list. Engagement labels and personas alone do not establish approval. For an unknown or ambiguous label, suggest plausible parents and ask for confirmation. Check [offers](offers.md) separately; audience membership alone doesn't establish every entitlement.
+Match the brief to one audience below before choosing a [theme](themes.md). An explicitly CRM-approved subsegment inherits its parent audience’s messaging and adds its specific eligibility conditions. V18 supplies no complete approved subsegment list. Engagement labels and personas alone do not establish approval. For an unknown or ambiguous label, suggest plausible audiences and ask for confirmation. Check [offers](offers.md) separately; audience membership alone doesn't establish every entitlement.
 
 ## Prospects
 
-Not yet subscribers. Drive style profile completion and signup by making the first experience easy to picture. Explain the sequence as future steps: style quiz and signup, stylist match and welcome, email or SMS preview before shipping, at-home try-on, then keep or return and give feedback at checkout. Reduce uncertainty with a concrete example. Don't imply an existing stylist, prepared box or available preview without stage-specific evidence.
+Not yet subscribers. Drive style profile completion and signup by making the first experience easy to picture. Explain the sequence as future steps: style quiz and signup, stylist match and welcome, email and SMS preview before shipping, at-home try-on, then keep or return and give feedback at checkout. Reduce uncertainty with a concrete example. Don't imply an existing stylist, prepared box or available preview without stage-specific evidence.
 
 ## Existing Customers
 
