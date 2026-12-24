@@ -4,13 +4,13 @@ import { startBrief } from '../skills/crm-newsletter/scripts/folder-lookup.mjs'
 
 test('Los Angeles midnight starts January; later refinements keep the original window', async t => {
   t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2027-01-01T07:59:59Z') })
-  const december = startBrief()
+  const decemberLookup = startBrief()
   t.mock.timers.tick(1000)
-  const january = startBrief()
+  const januaryLookup = startBrief()
   t.mock.timers.tick(40 * 86400000)
   const empty = () => []
-  assert.deepEqual((await december(empty)).months, ['2026-12', '2026-11', '2026-10'])
-  assert.deepEqual((await january(empty)).months, ['2027-01', '2026-12', '2026-11'])
+  assert.deepEqual((await decemberLookup(empty)).months, ['2026-12', '2026-11', '2026-10'])
+  assert.deepEqual((await januaryLookup(empty)).months, ['2027-01', '2026-12', '2026-11'])
 })
 
 const folders = new Map([
@@ -30,10 +30,10 @@ function list(path) {
   return folders.get(path)
 }
 
-const january = startBrief(Date.parse('2027-01-15T12:00Z'))
+const januaryLookup = startBrief(Date.parse('2027-01-15T12:00Z'))
 
 test('only unique in-window paths qualify; report ambiguous and missing months', async () => {
-  const result = await january(list)
+  const result = await januaryLookup(list)
   assert.deepEqual(result.paths, [
     '2027/MARKETING ASSETS/Flat Lays/01 JAN',
     '2027/MARKETING ASSETS/New Looks/1',
@@ -48,14 +48,14 @@ test('only unique in-window paths qualify; report ambiguous and missing months',
 
 test('failed or malformed listings discard even previously resolved paths', async () => {
   for (const fail of [async () => { throw new Error('offline') }, () => null]) {
-    const result = await january(path => path === '2026' ? fail() : list(path))
+    const result = await januaryLookup(path => path === '2026' ? fail() : list(path))
     assert.deepEqual(result.paths, [])
     assert.deepEqual(result.warnings, ['Folder lookup failed. Skip hero retrieval.'])
   }
 })
 
 test('duplicate parent names and competing aliases stop traversal at that level', async () => {
-  const result = await january(path => {
+  const result = await januaryLookup(path => {
     if (!path) return ['2027', '2027', '2026']
     if (path === '2026/MARKETING ASSETS') return ['Flats', 'Flat Lays']
     return list(path)
