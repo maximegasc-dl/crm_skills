@@ -4,7 +4,7 @@ description: Draft three competing DailyLook newsletters in chat for one operato
 disable-model-invocation: true
 ---
 
-# DailyLook CRM newsletter · test build 06
+# DailyLook CRM newsletter · test build 07
 
 **Hero retrieval: disabled.** Skip image lookup and search; use the copy-only fallback below. Enable only in a build tested in ChatLLM web for lookup invocation, permitted paths, missing and ambiguous folders, per-operator access and visual inspection.
 
@@ -50,15 +50,13 @@ Only when enabled and the brief is confirmed:
 
 ## Review
 
-Review each draft against the same evidence set for relevance and repetition. Compare its angle, inbox copy and CTA only against documented usage. Limit findings to the fields and dates covered.
-
-Before presenting, check A, B and C independently. For a confirmed offer, apply the [per-draft checks](references/offers.md#check-each-draft-against-the-confirmed-offer) against the same record, not another draft. Otherwise verify each option is free of incentives, redemption CTAs, offer links and terms. Correct mismatches and recheck the affected option.
+After hero selection or fallback, read [proposal review](references/reviewer.md) and run its checklist and correction process for A, B and C.
 
 ## Present in chat
 
-State the shared brief once: date, audience and any subsegment, parent theme, optional context, objective and applicable offer. Group shared warnings here.
+State the shared brief once: date, audience and any subsegment, parent theme, optional context, objective and applicable offer. Identify the review mode. Group shared warnings and skipped checks here once, naming affected identifiers.
 
-Use only **A**, **B**, **C** as headings, without pitches or angle labels. Each must stand alone. Return these fields in order for each:
+For usable options only, keep the original **A**, **B**, **C** headings without pitches or angle labels. Each must stand alone. Return these fields in order for each:
 
 1. Subject line
 2. Preheader
@@ -68,6 +66,8 @@ Use only **A**, **B**, **C** as headings, without pitches or angle labels. Each 
 6. Destination URL (map each placement to its full link, even when repeated)
 7. Required terms (only if applicable, in full for this option)
 
-Outside each option's copy, show its verified hero when available: exact filename, direct Drive link, file ID, any retouch warning and an inline preview if supported. Lack of inline display alone does not disqualify an inspected image. Follow with available review results. Do not invent a verdict.
+Outside each option's copy, show its verified hero when available: exact filename, direct Drive link, file ID, any retouch warning and an inline preview if supported. Lack of inline display alone does not disqualify an inspected image. Then report the final verdict, option-specific warnings and skipped checks, and corrections applied with rule citations (or none).
 
-End required output with one run record referencing the shared brief: test build from this document's title, package-relative names of files actually opened, resolved folders, image match and inspection counts, and whether an inspection cap applied. Mark unobserved data unavailable rather than zero. Only after this record may you add a short optional rationale.
+List **Blocked** options separately by identifier and unresolved reason with rule citation. Include applied corrections and skipped checks as above, but omit blocked copy and heroes. If all are blocked, go straight from the shared brief and warnings to this list.
+
+End required output with one run record referencing the shared brief: guidance version (test build from this document's title), files actually opened (package-relative paths for guidance, identifiers for external files), resolved folders, image match and inspection counts, and whether an inspection cap applied. Mark unobserved data unavailable rather than zero. Only after this record may you add a short optional rationale.
